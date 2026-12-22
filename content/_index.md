@@ -137,6 +137,60 @@ sidebar:
 </div>
 
 
+## 💄 Agent Plugin Kit
+
+Four plugins I design, build and release for coding agents. Each one turns a rule that usually lives in an agent's good intentions into a file and a check.
+
+<div class="hobby-cards">
+  <div class="hobby-card">
+    <a class="hobby-card__image-link" href="https://github.com/StarsExpress/Primer" target="_blank" rel="noopener noreferrer">
+      <img src="images/primer_logo.png" alt="Primer" style="background: #111827;">
+    </a>
+    <a class="hobby-card__arrow" href="https://github.com/StarsExpress/Primer" target="_blank" rel="noopener noreferrer" aria-label="Open Primer on GitHub">↗</a>
+    <a class="hobby-card__body-link" href="plugins/#primer">
+      <div class="hobby-card__tag">Leak Guard · Claude Code</div>
+      <div class="hobby-card__title">🧴Primer</div>
+      <div class="hobby-card__subtitle">Fail-closed check on what may leave a private repo — and what never may.</div>
+    </a>
+  </div>
+
+  <div class="hobby-card">
+    <a class="hobby-card__image-link" href="https://github.com/StarsExpress/Contour" target="_blank" rel="noopener noreferrer">
+      <img src="images/contour_logo.png" alt="Contour" style="background: #111827;">
+    </a>
+    <a class="hobby-card__arrow" href="https://github.com/StarsExpress/Contour" target="_blank" rel="noopener noreferrer" aria-label="Open Contour on GitHub">↗</a>
+    <a class="hobby-card__body-link" href="plugins/#contour">
+      <div class="hobby-card__tag">Version Control · Claude Code · DSH</div>
+      <div class="hobby-card__title">✏️Contour</div>
+      <div class="hobby-card__subtitle">One policy file for how agents commit, branch, open pull requests and merge.</div>
+    </a>
+  </div>
+
+  <div class="hobby-card">
+    <a class="hobby-card__image-link" href="https://github.com/StarsExpress/Blusher" target="_blank" rel="noopener noreferrer">
+      <img src="images/blusher_logo.png" alt="Blusher" style="background: #111827;">
+    </a>
+    <a class="hobby-card__arrow" href="https://github.com/StarsExpress/Blusher" target="_blank" rel="noopener noreferrer" aria-label="Open Blusher on GitHub">↗</a>
+    <a class="hobby-card__body-link" href="plugins/#blusher">
+      <div class="hobby-card__tag">Code Style · Claude Code · DSH</div>
+      <div class="hobby-card__title">🌸Blusher</div>
+      <div class="hobby-card__subtitle">Python format, style &amp; naming rules that Ruff and Black don't express.</div>
+    </a>
+  </div>
+
+  <div class="hobby-card">
+    <a class="hobby-card__image-link" href="https://github.com/StarsExpress/Eyeliner" target="_blank" rel="noopener noreferrer">
+      <img src="images/eyeliner_logo.png" alt="Eyeliner" style="background: #111827;">
+    </a>
+    <a class="hobby-card__arrow" href="https://github.com/StarsExpress/Eyeliner" target="_blank" rel="noopener noreferrer" aria-label="Open Eyeliner on GitHub">↗</a>
+    <a class="hobby-card__body-link" href="plugins/#eyeliner">
+      <div class="hobby-card__tag">Autograder · Claude Code · DSH</div>
+      <div class="hobby-card__title">🖋️Eyeliner</div>
+      <div class="hobby-card__subtitle">Rubric-driven grading of scanned PDFs — every score needs evidence.</div>
+    </a>
+  </div>
+</div>
+
 ## Some OSS Contributed & Hobbies Deployed
 
 <div class="hobby-cards">
@@ -144,7 +198,7 @@ sidebar:
     <a class="hobby-card__image-link" href="https://github.com/mpfaffenberger/code_puppy/pulls?q=is:pr+author:StarsExpress+is:merged" target="_blank" rel="noopener noreferrer">
       <img src="images/code_puppy_logo.png" alt="🐶Code Puppy" style="background: #111827;">
     </a>
-    <a class="hobby-card__arrow" href="https://github.com/mpfaffenberger/code_puppy/pulls?q=is:pr+author:StarsExpress+is:merged" target="_blank" rel="noopener noreferrer" aria-label="Open LinesShines live site">↗</a>
+    <a class="hobby-card__arrow" href="https://github.com/mpfaffenberger/code_puppy/pulls?q=is:pr+author:StarsExpress+is:merged" target="_blank" rel="noopener noreferrer" aria-label="Open merged Code Puppy pull requests">↗</a>
     <a class="hobby-card__body-link" href="notes/code_puppy/">
       <div class="hobby-card__tag">Open Source · Coding Agent</div>
       <div class="hobby-card__title">🐶Code Puppy</div>
