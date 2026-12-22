@@ -23,36 +23,39 @@ markup:
 
 menu:
   main:
+    - name: "💄Plugins"
+      pageRef: /plugins
+      weight: 1
     - name: "✨LinesShines"
       pageRef: /linesshines
-      weight: 1
+      weight: 2
     - name: "🙉MonkeyJOB"
       pageRef: /monkeyjob
-      weight: 2
+      weight: 3
     - name: "🪂SkyHorse"
       pageRef: /skyhorse
-      weight: 3
+      weight: 4
     - name: "📕Notes"
       pageRef: /notes
-      weight: 4
+      weight: 5
     - name: "💼Résumé"
       pageRef: /resume
-      weight: 5
+      weight: 6
     - name: "🌊Faraway Life"
       pageRef: /faraway-life
-      weight: 6
-    - name: Search
       weight: 7
+    - name: Search
+      weight: 8
       params:
         type: search
         math: true
     - name: GitHub
-      weight: 8
+      weight: 9
       url: "https://github.com/StarsExpress"
       params:
         icon: github
     - name: Theme
-      weight: 9
+      weight: 10
       params:
         type: theme-toggle
 
