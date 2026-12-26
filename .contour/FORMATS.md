@@ -21,7 +21,7 @@ it opens.
 An agent signs with its own address at the end of the commit body:
 
 ```
-Co-authored-by: DeepSeek Agent <noreply@deepseek.com>
+Co-authored-by: DeepSeek Harness <noreply@deepseek.com>
 ```
 
 `commits.agents` lists the addresses allowed to sign, so any other address fails
