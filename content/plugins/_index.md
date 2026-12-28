@@ -21,10 +21,12 @@ sidebar:
 
 | Name | Version | Role | What it does |
 |---|---|---|---|
-| **[Contour](#contour)** | <p><a href="https://github.com/StarsExpress/Contour/tags"><img src="https://img.shields.io/github/v/tag/StarsExpress/Contour?sort=semver&label=Latest" alt="Contour latest tag"></a></p> | Skill | **Governs** how agents follow each repo's version control habits, **by one config** |
-| **[Blusher](#blusher)** | <p><a href="https://github.com/StarsExpress/Blusher/tags"><img src="https://img.shields.io/github/v/tag/StarsExpress/Blusher?sort=semver&label=Latest" alt="Blusher latest tag"></a></p>| Hook | **Saves context** in AI coding by enforcing **type hints & clear naming** |
-| **[Eyeliner](#eyeliner)** | <p><a href="https://github.com/StarsExpress/Eyeliner/tags"><img src="https://img.shields.io/github/v/tag/StarsExpress/Eyeliner?sort=semver&label=Latest" alt="Eyeliner latest tag"></a></p>| Skill | Grades PDFs in batch, with **evidence behind every score** |
-| **[Primer](#primer)** | <p><a href="https://github.com/StarsExpress/Primer/tags"><img src="https://img.shields.io/github/v/tag/StarsExpress/Primer?sort=semver&label=Latest" alt="Primer latest tag"></a></p>| Hook | Keeps **private files** out of offline delivery |
+| **[Contour](#contour)** | <p><a href="https://github.com/StarsExpress/Contour/tags"><img src="https://img.shields.io/github/v/tag/StarsExpress/Contour?sort=semver&label=Latest" alt="Contour latest tag"></a></p> | Skill | **Governs** how agents follow each repo's version control habits, **by one config**. |
+| **[Blusher](#blusher)** | <p><a href="https://github.com/StarsExpress/Blusher/tags"><img src="https://img.shields.io/github/v/tag/StarsExpress/Blusher?sort=semver&label=Latest" alt="Blusher latest tag"></a></p>| Hook | **Saves context** in AI coding by enforcing **type hints & clear naming**. |
+| **[Eyeliner](#eyeliner)** | <p><a href="https://github.com/StarsExpress/Eyeliner/tags"><img src="https://img.shields.io/github/v/tag/StarsExpress/Eyeliner?sort=semver&label=Latest" alt="Eyeliner latest tag"></a></p>| Skill | Grades PDFs in batch, with **evidence behind every score**. |
+| **[Primer](#primer)** | <p><a href="https://github.com/StarsExpress/Primer/tags"><img src="https://img.shields.io/github/v/tag/StarsExpress/Primer?sort=semver&label=Latest" alt="Primer latest tag"></a></p>| Hook | Keeps **private files** out of offline delivery. |
+
+**Model-agnostic, open-weight first:** tested with DeepSeek V4 Pro + V4.1 Flash, GLM 5.3 Flash, Qwen 3.8 Flash, including lightweight tiers. Closed LLMs work too, such as Claude Sonnet + Opus.
 
 ## [Contour →](https://github.com/StarsExpress/Contour) {#contour}
 
