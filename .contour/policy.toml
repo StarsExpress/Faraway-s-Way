@@ -40,6 +40,10 @@ scope = "allow"
 align = "require"
 body_sections = ["why", "what", "verification"]
 agent_coauthor = "allow"
+# Review findings reach the code only when the user names them in the
+# session, and one request buys at most two pushes.
+agent_may_address_review = "on_request"
+max_pushes_per_request = 2
 
 # Whether a text ends with a period: allow, forbid or require.
 # Every text this repository writes ends with a full stop: subjects, titles,
