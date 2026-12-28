@@ -10,6 +10,8 @@ sidebar:
   .hero-intro { flex-direction: column !important; align-items: center !important; }
   .hero-intro .hero-text { text-align: center; }
   .hero-intro .hero-links { justify-content: center !important; }
+  .hero-intro .skill-row { justify-content: center; }
+  .hero-intro .hero-photo { width: 200px; height: 250px; }
 }
 .hobby-cards {
   display: grid;
@@ -99,28 +101,42 @@ sidebar:
   text-decoration: none !important;
   text-shadow: 0.4px 0 currentColor, -0.4px 0 currentColor, 0 0.4px currentColor, 0 -0.4px currentColor;
 }
+.hero-photo { position: relative; width: 240px; flex-shrink: 0; min-height: 250px; max-height: 420px; margin-top: 0.25rem; }
+.hero-photo img { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; object-fit: cover; border-radius: 8px; }
+.skill-row { display: flex; gap: 0.6rem; flex-wrap: wrap; }
+.skill-badge {
+  padding: 0.3rem 0.9rem;
+  border-radius: 9999px;
+  border: 2px solid #9ca3af;
+  color: #4b5563;
+  font-size: 0.92rem;
+  font-weight: 500;
+}
+.dark .skill-badge { border-color: #6b7280; color: #d1d5db; }
 </style>
 
 <div style="display: flex; gap: 0.6rem; flex-wrap: wrap; margin: 0.5rem 0 1.5rem;">
-  <span style="padding: 0.3rem 0.9rem; border-radius: 9999px; border: 2.5px solid #E53935; color: #E53935; font-size: 0.92rem; font-weight: 500;">😃I'm Yuan Jack Yao</span>
-  <span style="padding: 0.3rem 0.9rem; border-radius: 9999px; border: 2.5px solid #B8860B; color: #B8860B; font-size: 0.92rem; font-weight: 500;">🐝Conversational AI • Georgia Tech</span>
+  <span style="padding: 0.3rem 0.9rem; border-radius: 9999px; border: 2.5px solid #E53935; color: #E53935; font-size: 0.92rem; font-weight: 500;">😃Yuan Jack Yao</span>
+  <span style="padding: 0.3rem 0.9rem; border-radius: 9999px; border: 2.5px solid #B8860B; color: #B8860B; font-size: 0.92rem; font-weight: 500;">🐝Conversational AI TA • Georgia Tech</span>
   <span style="padding: 0.3rem 0.9rem; border-radius: 9999px; border: 2.5px solid #0071CE; color: #0071CE; font-size: 0.92rem; font-weight: 500;">Prev. AI DS III Intern @ Walmart🇺🇸</span>
   <span style="padding: 0.3rem 0.9rem; border-radius: 9999px; border: 2.5px solid #007A33; color: #007A33; font-size: 0.92rem; font-weight: 500;">Prev. Junior DS @ SUEZ • Shanghai🇨🇳</span>
 </div>
 
-<div class="hero-intro" style="display: flex; flex-direction: row; align-items: flex-start; gap: 2rem; width: 100%; margin: 1rem 0 0;">
-  <img src="images/profile.jpg" alt="Yuan Jack Yao" style="width: 200px; height: 250px; border-radius: 8px; object-fit: cover; flex-shrink: 0;" />
+<div class="hero-intro" style="display: flex; flex-direction: row; align-items: stretch; gap: 2rem; width: 100%; margin: 1rem 0 0;">
+  <div class="hero-photo"><img src="images/profile.jpg" alt="Yuan Jack Yao" /></div>
   <div class="hero-text" style="display: flex; flex-direction: column; gap: 0.75rem; flex: 1; padding-top: 0.25rem;">
+    <div class="skill-row">
+      <span class="skill-badge">🧰AI Harness</span>
+      <span class="skill-badge">⚙️Agent DevOps</span>
+      <span class="skill-badge">🤝Open to FDE/AIE/MLE Roles</span>
+    </div>
     <p style="font-size: 18px; line-height: 1.6;">
-      In Chinese, my name is『Yao Yuan』.<br/>
-      Faraway, in Chinese, is also "yao yuan".<br/>
+      In Chinese, my name is『Yao Yuan』. Faraway, in Chinese, is also "yao yuan".<br/>
       Back to good old school days, I had 🎙️homophone nickname "Faraway" 😉
     </p>
     <p style="font-size: 18px; line-height: 1.6;">
-      A big passion of mine is building & delivering AI/ML systems, and clear communication with clients.
-      It was all my full-time Data Scientist role in Shanghai, China.<br/><br/>
-      Bringing it into U.S., I keep deploying Agentic AI to
-      closely connect AI products & real-time demands. Welcome to chat 🤓
+      Since internship & teaching assistantship, I have been building AI systems and harnesses: model-agnostic skills & hooks that keep agents reliable on real work, customized to different scenarios.<br/><br/>
+      Before that, I worked full-time in Shanghai, delivering ML applications directly with clients.
     </p>
   <div class="hero-links" style="display: flex; gap: 1.5rem; flex-wrap: wrap; align-items: center; font-size: 1rem;">
       <a href="https://github.com/StarsExpress" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; gap: 0.5rem; text-decoration: none; font-size: 1.2rem;">
