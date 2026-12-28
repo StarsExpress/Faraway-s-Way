@@ -1,8 +1,9 @@
-# Claude reviews every non-draft pull request opened from this repository and
-# posts the result as one bot comment per PR. Adapted from the Eyeliner
-# project's code_review workflow. The `<!-- claude-review -->` marker and the
-# `github-actions[bot]` author together are what .contour/policy.toml trusts as
-# review findings, so keep both when editing this file.
+# Claude reviews every non-draft, non-bot pull request opened from this
+# repository and posts the result as one bot comment per PR. Adapted from the
+# Eyeliner project's code_review workflow. The `<!-- claude-review -->` marker
+# and the `github-actions[bot]` author together are what the contour skill's
+# "After a review" rule trusts as review findings, so keep both when editing
+# this file.
 name: Code Review
 
 on:
