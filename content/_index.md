@@ -103,9 +103,9 @@ sidebar:
 
 <div style="display: flex; gap: 0.6rem; flex-wrap: wrap; margin: 0.5rem 0 1.5rem;">
   <span style="padding: 0.3rem 0.9rem; border-radius: 9999px; border: 2.5px solid #E53935; color: #E53935; font-size: 0.92rem; font-weight: 500;">😃I'm Yuan Jack Yao</span>
+  <span style="padding: 0.3rem 0.9rem; border-radius: 9999px; border: 2.5px solid #B8860B; color: #B8860B; font-size: 0.92rem; font-weight: 500;">🐝Conversational AI • Georgia Tech</span>
   <span style="padding: 0.3rem 0.9rem; border-radius: 9999px; border: 2.5px solid #0071CE; color: #0071CE; font-size: 0.92rem; font-weight: 500;">Prev. AI DS III Intern @ Walmart🇺🇸</span>
-  <span style="padding: 0.3rem 0.9rem; border-radius: 9999px; border: 2.5px solid #007A33; color: #007A33; font-size: 0.92rem; font-weight: 500;">Former Junior DS @ SUEZ · Shanghai🇨🇳</span>
-  <span style="padding: 0.3rem 0.9rem; border-radius: 9999px; border: 2.5px solid #B8860B; color: #B8860B; font-size: 0.92rem; font-weight: 500;">School of CSE · Georgia Tech🐝</span>
+  <span style="padding: 0.3rem 0.9rem; border-radius: 9999px; border: 2.5px solid #007A33; color: #007A33; font-size: 0.92rem; font-weight: 500;">Prev. Junior DS @ SUEZ • Shanghai🇨🇳</span>
 </div>
 
 <div class="hero-intro" style="display: flex; flex-direction: row; align-items: flex-start; gap: 2rem; width: 100%; margin: 1rem 0 0;">
@@ -137,6 +137,61 @@ sidebar:
 </div>
 
 
+## Agent Plugins
+
+Extensible skills and hooks, created to solve repeated workflow frictions which I ran into.
+
+<div class="hobby-cards">
+  <div class="hobby-card">
+    <a class="hobby-card__image-link" href="https://github.com/StarsExpress/Contour" target="_blank" rel="noopener noreferrer">
+      <img src="images/contour_logo.png" alt="Contour" style="background: #111827;">
+    </a>
+    <a class="hobby-card__arrow" href="https://github.com/StarsExpress/Contour" target="_blank" rel="noopener noreferrer" aria-label="Open Contour on GitHub">↗</a>
+    <a class="hobby-card__body-link" href="plugins/#contour">
+      <div class="hobby-card__tag">Version Control Governance</div>
+      <div class="hobby-card__title">🗺️Contour</div>
+      <div class="hobby-card__subtitle">One file to govern how agents handle commits, PRs, merges, branches, and code review follow-ups.</div>
+    </a>
+  </div>
+
+  <div class="hobby-card">
+    <a class="hobby-card__image-link" href="https://github.com/StarsExpress/Blusher" target="_blank" rel="noopener noreferrer">
+      <img src="images/blusher_logo.png" alt="Blusher" style="background: #111827;">
+    </a>
+    <a class="hobby-card__arrow" href="https://github.com/StarsExpress/Blusher" target="_blank" rel="noopener noreferrer" aria-label="Open Blusher on GitHub">↗</a>
+    <a class="hobby-card__body-link" href="plugins/#blusher">
+      <div class="hobby-card__tag">Python Clarity Hook</div>
+      <div class="hobby-card__title">🌸Blusher</div>
+      <div class="hobby-card__subtitle">Reduce context by requiring clear Python code during AI coding.</div>
+    </a>
+  </div>
+
+  <div class="hobby-card">
+    <a class="hobby-card__image-link" href="https://github.com/StarsExpress/Eyeliner" target="_blank" rel="noopener noreferrer">
+      <img src="images/eyeliner_logo.png" alt="Eyeliner" style="background: #111827;">
+    </a>
+    <a class="hobby-card__arrow" href="https://github.com/StarsExpress/Eyeliner" target="_blank" rel="noopener noreferrer" aria-label="Open Eyeliner on GitHub">↗</a>
+    <a class="hobby-card__body-link" href="plugins/#eyeliner">
+      <div class="hobby-card__tag">Autograder Skills</div>
+      <div class="hobby-card__title">🖋️Eyeliner</div>
+      <div class="hobby-card__subtitle">Rubric-driven auto-grading of PDFs: evidence-based scores.</div>
+    </a>
+  </div>
+
+  <div class="hobby-card">
+    <a class="hobby-card__image-link" href="https://github.com/StarsExpress/Primer" target="_blank" rel="noopener noreferrer">
+      <img src="images/primer_logo.png" alt="Primer" style="background: #111827;">
+    </a>
+    <a class="hobby-card__arrow" href="https://github.com/StarsExpress/Primer" target="_blank" rel="noopener noreferrer" aria-label="Open Primer on GitHub">↗</a>
+    <a class="hobby-card__body-link" href="plugins/#primer">
+      <div class="hobby-card__tag">File Leak Guard</div>
+      <div class="hobby-card__title">🧴Primer</div>
+      <div class="hobby-card__subtitle">Fail-closed check on what may enter offline delivery — and what should never leave a private repo.</div>
+    </a>
+  </div>
+
+</div>
+
 ## Some OSS Contributed & Hobbies Deployed
 
 <div class="hobby-cards">
@@ -144,7 +199,7 @@ sidebar:
     <a class="hobby-card__image-link" href="https://github.com/mpfaffenberger/code_puppy/pulls?q=is:pr+author:StarsExpress+is:merged" target="_blank" rel="noopener noreferrer">
       <img src="images/code_puppy_logo.png" alt="🐶Code Puppy" style="background: #111827;">
     </a>
-    <a class="hobby-card__arrow" href="https://github.com/mpfaffenberger/code_puppy/pulls?q=is:pr+author:StarsExpress+is:merged" target="_blank" rel="noopener noreferrer" aria-label="Open LinesShines live site">↗</a>
+    <a class="hobby-card__arrow" href="https://github.com/mpfaffenberger/code_puppy/pulls?q=is:pr+author:StarsExpress+is:merged" target="_blank" rel="noopener noreferrer" aria-label="Open merged Code Puppy pull requests">↗</a>
     <a class="hobby-card__body-link" href="notes/code_puppy/">
       <div class="hobby-card__tag">Open Source · Coding Agent</div>
       <div class="hobby-card__title">🐶Code Puppy</div>

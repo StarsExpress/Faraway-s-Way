@@ -21,3 +21,88 @@ a[href^="/faraway-life"]::before {
 .hextra-search-wrapper {
   max-width: 9rem;
 }
+
+/* Navbar: with Plugins added, mid-width screens have no room for a full search
+   box, so it shrinks to an icon-sized square with a centred magnifier. The
+   input stays visible and focusable: clicking it, or pressing Ctrl K, expands
+   the box for typing and collapses back on blur. */
+
+@media (min-width: 768px) and (max-width: 1199px) {
+  .hextra-search-wrapper {
+    max-width: 2.25rem;
+    transition: max-width 0.2s ease;
+  }
+
+  .hextra-search-wrapper:focus-within {
+    max-width: 9rem;
+  }
+
+  .hextra-search-wrapper input {
+    background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%239CA3AF' stroke-width='2.5' stroke-linecap='round'><circle cx='11' cy='11' r='7'/><path d='m21 21-4.3-4.3'/></svg>");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 1rem;
+    color: transparent;
+  }
+
+  .hextra-search-wrapper:not(:focus-within) input::placeholder {
+    color: transparent;
+  }
+
+  .hextra-search-wrapper:focus-within input {
+    background-image: none;
+    color: inherit;
+  }
+
+  .hextra-search-wrapper kbd {
+    display: none;
+  }
+
+  .hextra-nav-container nav > a {
+    white-space: nowrap;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .hextra-nav-container nav {
+    gap: 0;
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+  }
+
+  .hextra-nav-container nav > a {
+    font-size: 0.72rem;
+    padding-left: 0.2rem;
+    padding-right: 0.2rem;
+  }
+
+  a[href^="/faraway-life"] {
+    margin-left: 0.4rem;
+  }
+
+  a[href^="/faraway-life"]::before {
+    left: -0.2rem;
+  }
+}
+
+/* Plugins page: brand logos in the platform lines above the table. */
+
+.runs-as-logo {
+  display: inline-block;
+  height: 1.35rem;
+  width: 1.35rem;
+  vertical-align: middle;
+  margin: 0.15rem 0.35rem 0.15rem 0;
+}
+
+.logo-dark {
+  display: none;
+}
+
+.dark .logo-light {
+  display: none;
+}
+
+.dark .logo-dark {
+  display: inline-block;
+}
