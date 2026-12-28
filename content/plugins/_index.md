@@ -17,7 +17,7 @@ sidebar:
 **All four are available on**
 <img class="runs-as-logo" src="../images/deepseek_logo.svg" alt="" title="DeepSeek Harness"> DeepSeek Harness |
 <img class="runs-as-logo" src="../images/claude_logo.svg" alt="" title="Claude Code"> Claude Code |
-<img class="runs-as-logo" src="../images/python_logo.svg" alt="" title="Python package"> Python Package
+<img class="runs-as-logo logo-light" src="../images/python_logo.svg" alt="" title="Python package"><img class="runs-as-logo logo-dark" src="../images/python_logo_dark.svg" alt="" title="Python package"> Python Package
 
 | Name | Version | Role | What it does |
 |---|---|---|---|

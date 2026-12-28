@@ -29,7 +29,7 @@ Co-authored-by: DeepSeek Harness <noreply@deepseek.com>
 request body carries the same trailer, because `prs.agent_coauthor` is `allow`.
 
 Scopes name the part of the site that moved: `notes`, `resume`,
-`linesshines`, `monkeyjob`, `skyhorse`, `faraway-life`, `theme`, `deploy`.
+`linesshines`, `monkeyjob`, `skyhorse`, `faraway-life`, `plugins`, `theme`, `deploy`.
 Omit the scope for repository-wide changes such as this policy.
 
 ## Merge commit
