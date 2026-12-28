@@ -22,7 +22,10 @@ a[href^="/faraway-life"]::before {
   max-width: 9rem;
 }
 
-/* Navbar: with Plugins added, mid-width screens have no room for the search box (Ctrl K still works). */
+/* Navbar: with Plugins added, mid-width screens have no room for the search box.
+   The box is hidden, not just small, and the sidebar copy is md:hidden here, so
+   the theme script (flexsearch.js) finds no visible .hextra-search-wrapper in
+   this band: click search and the Ctrl K shortcut are both gone until 1200px. */
 
 @media (min-width: 768px) and (max-width: 1199px) {
   .hextra-search-wrapper {
