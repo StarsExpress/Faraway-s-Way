@@ -135,7 +135,7 @@ sidebar:
       Back to good old school days, I had 🎙️homophone nickname "Faraway" 😉
     </p>
     <p style="font-size: 18px; line-height: 1.6;">
-      Since internship & teaching assistantship, I have been building AI systems and harnesses: model-agnostic skills & hooks that keep agents reliable on real work, customized to different scenarios.<br/><br/>
+      Since my internship and teaching assistantship, I have been building AI systems and harnesses: model-agnostic skills & hooks that keep agents reliable on real work, customized to different scenarios.<br/><br/>
       Before that, I worked full-time in Shanghai, delivering ML applications directly with clients.
     </p>
   <div class="hero-links" style="display: flex; gap: 1.5rem; flex-wrap: wrap; align-items: center; font-size: 1rem;">
