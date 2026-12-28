@@ -23,7 +23,7 @@ markup:
 
 menu:
   main:
-    - name: "💄Plugins"
+    - name: "🔮Plugins"
       pageRef: /plugins
       weight: 1
     - name: "✨LinesShines"
